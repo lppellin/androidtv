@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect, useCallback } from 'react';
-import { StyleSheet, Text, View, TouchableOpacity, Animated, Dimensions, Platform, TVEventHandler, FlatList, Image } from 'react-native';
+import { StyleSheet, Text, View, TouchableOpacity, Animated, Dimensions, Platform, TVEventHandler, FlatList, Image, BackHandler } from 'react-native';
 import { WebView } from 'react-native-webview';
 import { StatusBar } from 'expo-status-bar';
 import { BlurView } from 'expo-blur';
@@ -18,24 +18,99 @@ const getAutoplayUrl = (url) => {
 };
 
 const runScript = `
-  setInterval(() => {
-    const closeBtn = document.querySelector('.vip-modal-close');
-    if (closeBtn) {
-      closeBtn.click();
+  (function() {
+    // Robust CSS Injection
+    const css = \`
+      #vipModal, .vip-modal-overlay, .vip-modal-content, .vip-modal-close,
+      div[id*="vipModal"], div[class*="vip-modal"] {
+        display: none !important;
+        opacity: 0 !important;
+        visibility: hidden !important;
+        pointer-events: none !important;
+        width: 0 !important;
+        height: 0 !important;
+        z-index: -99999 !important;
+        position: absolute !important;
+        top: -9999px !important;
+        left: -9999px !important;
+      }
+    \`;
+    
+    function injectStyle() {
+      try {
+        if (document.getElementById('anti-modal-style')) return;
+        const style = document.createElement('style');
+        style.id = 'anti-modal-style';
+        style.appendChild(document.createTextNode(css));
+        (document.head || document.documentElement).appendChild(style);
+      } catch (e) {}
     }
-  }, 1000);
+
+    function nukeModal() {
+      try {
+        const selectors = [
+          '#vipModal',
+          '.vip-modal-overlay',
+          '.vip-modal-content',
+          '.vip-modal-close',
+          'div[class*="vip-modal"]'
+        ];
+        
+        selectors.forEach(selector => {
+           const elements = document.querySelectorAll(selector);
+           elements.forEach(el => {
+             // 1. Clear content so it can't render anything
+             el.innerHTML = '';
+             // 2. Hard style override
+             el.setAttribute('style', 'display: none !important; visibility: hidden !important; opacity: 0 !important; pointer-events: none !important;');
+             // 3. Remove loop
+             if (el.parentNode) el.parentNode.removeChild(el);
+           });
+        });
+      } catch (e) {}
+    }
+
+    // High performance loop
+    function loop() {
+      injectStyle();
+      nukeModal();
+      requestAnimationFrame(loop);
+    }
+    
+    // Start mechanisms
+    injectStyle();
+    loop();
+    
+    // Backup interval
+    setInterval(loop, 500);
+
+    // Debug
+    window.ReactNativeWebView.postMessage("Refined Block Script Loaded");
+  })();
   true;
 `;
 
 export default function App() {
+  // Debug to verify logs are visible
+  useEffect(() => {
+    console.log("App Component Mounted - Logging Active");
+  }, []);
+
   const [currentChannel, setCurrentChannel] = useState(CHANNELS[0]);
   const [isMenuOpen, setIsMenuOpen] = useState(true);
+  const [debugLog, setDebugLog] = useState("Waiting for logs...");
   const slideAnim = useRef(new Animated.Value(0)).current;
   const tvEventHandler = useRef(null);
 
   // Use refs for current state to access inside event listeners without dependency cycles
   const isMenuOpenRef = useRef(isMenuOpen);
   useEffect(() => { isMenuOpenRef.current = isMenuOpen; }, [isMenuOpen]);
+
+  // Debug logging
+  const handleWebViewMessage = (event) => {
+    console.log("WebView Log:", event.nativeEvent.data);
+    setDebugLog(event.nativeEvent.data);
+  };
 
   const openMenu = useCallback(() => {
     if (isMenuOpenRef.current) return; // Already open
@@ -69,25 +144,21 @@ export default function App() {
     openMenu();
 
     // Web Key Listener
+    // Web Key Listener
     if (Platform.OS === 'web') {
-      const handleKeyDown = (e) => {
-        if (e.key === 'Enter') {
-          // If menu is closed, Open it. 
-          // If menu is open, maybe Select? (Handled by TouchableOpacity onPress usually)
-          // User requested: "When pressing ok (enter) open channel list"
-          openMenu();
-        }
-      };
-      // Attach to window
-      window.addEventListener('keydown', handleKeyDown);
-      return () => window.removeEventListener('keydown', handleKeyDown);
+      // Optional: Add a key to simulate Menu button for web testing if needed
+      // const handleKeyDown = (e) => { if (e.key === 'm') toggleMenu(); };
+      // window.addEventListener('keydown', handleKeyDown);
+      // return () => window.removeEventListener('keydown', handleKeyDown);
     } else if (Platform.isTV) {
       // Native TV Event Listener
       if (TVEventHandler) {
         tvEventHandler.current = new TVEventHandler();
         tvEventHandler.current.enable(this, function (cmp, evt) {
-          if (evt && (evt.eventType === 'select' || evt.eventType === 'center')) {
-            openMenu();
+          if (evt) {
+            if (evt.eventType === 'menu') {
+              toggleMenu();
+            }
           }
         });
       }
@@ -97,7 +168,19 @@ export default function App() {
         }
       };
     }
-  }, [openMenu]); // Added openMenu to deps, but openMenu is stable via useCallback
+  }, [openMenu]);
+
+  useEffect(() => {
+    const backAction = () => {
+      if (isMenuOpenRef.current) {
+        closeMenu();
+        return true;
+      }
+      return false;
+    };
+    const backHandler = BackHandler.addEventListener('hardwareBackPress', backAction);
+    return () => backHandler.remove();
+  }, [closeMenu]);
 
   const handleChannelSelect = (channel) => {
     setCurrentChannel(channel);
@@ -130,9 +213,16 @@ export default function App() {
             allowsFullscreenVideo={true}
             mediaPlaybackRequiresUserAction={false}
             backgroundColor="black"
-            injectedJavaScript={runScript}
+            injectedJavaScriptBeforeContentLoaded={runScript}
+            injectedJavaScriptForMainFrameOnly={false}
+            onMessage={handleWebViewMessage}
           />
         )}
+      </View>
+
+      {/* Debug Overlay */}
+      <View style={{ position: 'absolute', bottom: 10, right: 10, backgroundColor: 'rgba(0,0,0,0.7)', padding: 5, zIndex: 9999 }}>
+        <Text style={{ color: 'yellow', fontSize: 14 }}>Debug: {debugLog}</Text>
       </View>
 
       {/* Toggle Button (Visible when menu is closed) */}
