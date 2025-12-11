@@ -1,0 +1,560 @@
+[
+    {
+        "id": "1",
+        "name": "Amazon Prime Video",
+        "url": "https://embedcanais.com/amazonprimevideo/",
+        "imgUrl": "https://embedcanais.com/images/amazonprimevideo.png"
+    },
+    {
+        "id": "2",
+        "name": "Animal Planet",
+        "url": "https://embedcanais.com/animalplanet/",
+        "imgUrl": "https://embedcanais.com/images/animalplanet.png"
+    },
+    {
+        "id": "3",
+        "name": "Band SP",
+        "url": "https://embedcanais.com/bandsp/",
+        "imgUrl": "https://embedcanais.com/images/bandsp.png"
+    },
+    {
+        "id": "4",
+        "name": "Band Sports",
+        "url": "https://embedcanais.com/bandsports/",
+        "imgUrl": "https://embedcanais.com/images/bandsports.png"
+    },
+    {
+        "id": "5",
+        "name": "BandNews",
+        "url": "https://embedcanais.com/bandnews/",
+        "imgUrl": "https://embedcanais.com/images/bandnews.png"
+    },
+    {
+        "id": "6",
+        "name": "Canal Off",
+        "url": "https://embedcanais.com/canaloff/",
+        "imgUrl": "https://embedcanais.com/images/canaloff.png"
+    },
+    {
+        "id": "7",
+        "name": "Cartoon Network",
+        "url": "https://embedcanais.com/cartoonnetwork/",
+        "imgUrl": "https://embedcanais.com/images/cartoonnetwork.png"
+    },
+    {
+        "id": "8",
+        "name": "Cartoonito",
+        "url": "https://embedcanais.com/cartoonito/",
+        "imgUrl": "https://embedcanais.com/images/cartoonito.png"
+    },
+    {
+        "id": "9",
+        "name": "CazéTV",
+        "url": "https://embedcanais.com/cazetv/",
+        "imgUrl": "https://embedcanais.com/images/cazetv.png"
+    },
+    {
+        "id": "10",
+        "name": "Cinemax",
+        "url": "https://embedcanais.com/cinemax/",
+        "imgUrl": "https://embedcanais.com/images/cinemax.png"
+    },
+    {
+        "id": "11",
+        "name": "CNN Brasil",
+        "url": "https://embedcanais.com/cnnbrasil/",
+        "imgUrl": "https://embedcanais.com/images/cnnbrasil.png"
+    },
+    {
+        "id": "12",
+        "name": "Comedy Central",
+        "url": "https://embedcanais.com/comedycentral/",
+        "imgUrl": "https://embedcanais.com/images/comedycentral.png"
+    },
+    {
+        "id": "13",
+        "name": "Discovery Channel",
+        "url": "https://embedcanais.com/discoverychannel/",
+        "imgUrl": "https://embedcanais.com/images/discoverychannel.png"
+    },
+    {
+        "id": "14",
+        "name": "Discovery Home & Health",
+        "url": "https://embedcanais.com/discoveryhh/",
+        "imgUrl": "https://embedcanais.com/images/discoveryhh.png"
+    },
+    {
+        "id": "15",
+        "name": "Discovery Kids",
+        "url": "https://embedcanais.com/discoverykids/",
+        "imgUrl": "https://embedcanais.com/images/discoverykids.png"
+    },
+    {
+        "id": "16",
+        "name": "Discovery Science",
+        "url": "https://embedcanais.com/discoveryscience/",
+        "imgUrl": "https://embedcanais.com/images/discoveryscience.png"
+    },
+    {
+        "id": "17",
+        "name": "Discovery Theater",
+        "url": "https://embedcanais.com/discoverytheater/",
+        "imgUrl": "https://embedcanais.com/images/discoverytheater.png"
+    },
+    {
+        "id": "18",
+        "name": "Discovery Turbo",
+        "url": "https://embedcanais.com/discoveryturbo/",
+        "imgUrl": "https://embedcanais.com/images/discoveryturbo.png"
+    },
+    {
+        "id": "19",
+        "name": "Discovery World",
+        "url": "https://embedcanais.com/discoveryworld/",
+        "imgUrl": "https://embedcanais.com/images/discoveryworld.png"
+    },
+    {
+        "id": "20",
+        "name": "Disney+",
+        "url": "https://embedcanais.com/disneyplus/",
+        "imgUrl": "https://embedcanais.com/images/disneyplus.png"
+    },
+    {
+        "id": "21",
+        "name": "DreamWorks",
+        "url": "https://embedcanais.com/dreamworks/",
+        "imgUrl": "https://embedcanais.com/images/dreamworks.png"
+    },
+    {
+        "id": "22",
+        "name": "ESPN",
+        "url": "https://embedcanais.com/espn/",
+        "imgUrl": "https://embedcanais.com/images/espn.png"
+    },
+    {
+        "id": "23",
+        "name": "ESPN 2",
+        "url": "https://embedcanais.com/espn2/",
+        "imgUrl": "https://embedcanais.com/images/espn.png"
+    },
+    {
+        "id": "24",
+        "name": "ESPN 3",
+        "url": "https://embedcanais.com/espn3/",
+        "imgUrl": "https://embedcanais.com/images/espn.png"
+    },
+    {
+        "id": "25",
+        "name": "ESPN 4",
+        "url": "https://embedcanais.com/espn4/",
+        "imgUrl": "https://embedcanais.com/images/espn.png"
+    },
+    {
+        "id": "26",
+        "name": "ESPN 5",
+        "url": "https://embedcanais.com/espn5/",
+        "imgUrl": "https://embedcanais.com/images/espn.png"
+    },
+    {
+        "id": "27",
+        "name": "ESPN 6",
+        "url": "https://embedcanais.com/espn6/",
+        "imgUrl": "https://embedcanais.com/images/espn.png"
+    },
+    {
+        "id": "28",
+        "name": "Food Network",
+        "url": "https://embedcanais.com/foodnetwork/",
+        "imgUrl": "https://embedcanais.com/images/foodnetwork.png"
+    },
+    {
+        "id": "29",
+        "name": "Globo MG",
+        "url": "https://embedcanais.com/globomg/",
+        "imgUrl": "https://embedcanais.com/images/globo.webp"
+    },
+    {
+        "id": "30",
+        "name": "Globo RJ",
+        "url": "https://embedcanais.com/globorj/",
+        "imgUrl": "https://embedcanais.com/images/globo.webp"
+    },
+    {
+        "id": "31",
+        "name": "Globo RS",
+        "url": "https://embedcanais.com/globors/",
+        "imgUrl": "https://embedcanais.com/images/globo.webp"
+    },
+    {
+        "id": "32",
+        "name": "Globo SP",
+        "url": "https://embedcanais.com/globosp/",
+        "imgUrl": "https://embedcanais.com/images/globo.webp"
+    },
+    {
+        "id": "33",
+        "name": "GloboNews",
+        "url": "https://embedcanais.com/globonews/",
+        "imgUrl": "https://embedcanais.com/images/globonews.png"
+    },
+    {
+        "id": "34",
+        "name": "Globoplay Novelas",
+        "url": "https://embedcanais.com/globoplaynovelas/",
+        "imgUrl": "https://embedcanais.com/images/globoplaynovelas.png"
+    },
+    {
+        "id": "35",
+        "name": "Gloob",
+        "url": "https://embedcanais.com/gloob/",
+        "imgUrl": "https://embedcanais.com/images/gloob.png"
+    },
+    {
+        "id": "36",
+        "name": "Gloobinho",
+        "url": "https://embedcanais.com/gloobinho/",
+        "imgUrl": "https://embedcanais.com/images/gloobinho.png"
+    },
+    {
+        "id": "37",
+        "name": "GNT",
+        "url": "https://embedcanais.com/gnt/",
+        "imgUrl": "https://embedcanais.com/images/gnt.png"
+    },
+    {
+        "id": "38",
+        "name": "HBO",
+        "url": "https://embedcanais.com/hbo/",
+        "imgUrl": "https://embedcanais.com/images/hbo.png"
+    },
+    {
+        "id": "39",
+        "name": "HBO 2",
+        "url": "https://embedcanais.com/hbo2/",
+        "imgUrl": "https://embedcanais.com/images/hbo2.png"
+    },
+    {
+        "id": "40",
+        "name": "HBO Family",
+        "url": "https://embedcanais.com/hbofamily/",
+        "imgUrl": "https://embedcanais.com/images/hbofamily.png"
+    },
+    {
+        "id": "41",
+        "name": "HBO Mundi",
+        "url": "https://embedcanais.com/hbomundi/",
+        "imgUrl": "https://embedcanais.com/images/hbomundi.png"
+    },
+    {
+        "id": "42",
+        "name": "HBO Plus",
+        "url": "https://embedcanais.com/hboplus/",
+        "imgUrl": "https://embedcanais.com/images/hboplus.png"
+    },
+    {
+        "id": "43",
+        "name": "HBO Pop",
+        "url": "https://embedcanais.com/hbopop/",
+        "imgUrl": "https://embedcanais.com/images/hbopop.png"
+    },
+    {
+        "id": "44",
+        "name": "HBO Signature",
+        "url": "https://embedcanais.com/hbosignature/",
+        "imgUrl": "https://embedcanais.com/images/hbosignature.png"
+    },
+    {
+        "id": "45",
+        "name": "HBO Xtreme",
+        "url": "https://embedcanais.com/hboxtreme/",
+        "imgUrl": "https://embedcanais.com/images/hboxtreme.png"
+    },
+    {
+        "id": "46",
+        "name": "HGTV",
+        "url": "https://embedcanais.com/hgtv/",
+        "imgUrl": "https://embedcanais.com/images/hgtv.png"
+    },
+    {
+        "id": "47",
+        "name": "History",
+        "url": "https://embedcanais.com/history/",
+        "imgUrl": "https://embedcanais.com/images/history.png"
+    },
+    {
+        "id": "48",
+        "name": "History 2",
+        "url": "https://embedcanais.com/history2/",
+        "imgUrl": "https://embedcanais.com/images/history2.png"
+    },
+    {
+        "id": "49",
+        "name": "Investigation Discovery",
+        "url": "https://embedcanais.com/discoveryid/",
+        "imgUrl": "https://embedcanais.com/images/discoveryid.png"
+    },
+    {
+        "id": "50",
+        "name": "Jovem Pan News",
+        "url": "https://embedcanais.com/jovempannews/",
+        "imgUrl": "https://embedcanais.com/images/jovempannews.png"
+    },
+    {
+        "id": "51",
+        "name": "Max",
+        "url": "https://embedcanais.com/max/",
+        "imgUrl": "https://embedcanais.com/images/max.png"
+    },
+    {
+        "id": "52",
+        "name": "Megapix",
+        "url": "https://embedcanais.com/megapix/",
+        "imgUrl": "https://embedcanais.com/images/megapix.png"
+    },
+    {
+        "id": "53",
+        "name": "MTV",
+        "url": "https://embedcanais.com/mtv/",
+        "imgUrl": "https://embedcanais.com/images/mtv.png"
+    },
+    {
+        "id": "54",
+        "name": "Multishow",
+        "url": "https://embedcanais.com/multishow/",
+        "imgUrl": "https://embedcanais.com/images/multishow.png"
+    },
+    {
+        "id": "55",
+        "name": "N Sports",
+        "url": "https://embedcanais.com/nsports/",
+        "imgUrl": "https://embedcanais.com/images/nsports.png"
+    },
+    {
+        "id": "56",
+        "name": "Nick Jr.",
+        "url": "https://embedcanais.com/nickjr/",
+        "imgUrl": "https://embedcanais.com/images/nickjr.png"
+    },
+    {
+        "id": "57",
+        "name": "Nickelodeon",
+        "url": "https://embedcanais.com/nickelodeon/",
+        "imgUrl": "https://embedcanais.com/images/nickelodeon.png"
+    },
+    {
+        "id": "58",
+        "name": "Nosso Futebol",
+        "url": "https://embedcanais.com/nossofutebol/",
+        "imgUrl": "https://embedcanais.com/images/nossofutebol.png"
+    },
+    {
+        "id": "59",
+        "name": "Paramount +",
+        "url": "https://embedcanais.com/paramountplus/",
+        "imgUrl": "https://embedcanais.com/images/paramountplus.png"
+    },
+    {
+        "id": "60",
+        "name": "Paramount Network",
+        "url": "https://embedcanais.com/paramountnetwork/",
+        "imgUrl": "https://embedcanais.com/images/paramountnetwork.png"
+    },
+    {
+        "id": "61",
+        "name": "Premiere 2",
+        "url": "https://embedcanais.com/premiere2/",
+        "imgUrl": "https://embedcanais.com/images/premiere2.png"
+    },
+    {
+        "id": "62",
+        "name": "Premiere 3",
+        "url": "https://embedcanais.com/premiere3/",
+        "imgUrl": "https://embedcanais.com/images/premiere3.png"
+    },
+    {
+        "id": "63",
+        "name": "Premiere 4",
+        "url": "https://embedcanais.com/premiere4/",
+        "imgUrl": "https://embedcanais.com/images/premiere4.png"
+    },
+    {
+        "id": "64",
+        "name": "Premiere 5",
+        "url": "https://embedcanais.com/premiere5/",
+        "imgUrl": "https://embedcanais.com/images/premiere5.png"
+    },
+    {
+        "id": "65",
+        "name": "Premiere 6",
+        "url": "https://embedcanais.com/premiere6/",
+        "imgUrl": "https://embedcanais.com/images/premiere6.png"
+    },
+    {
+        "id": "66",
+        "name": "Premiere 7",
+        "url": "https://embedcanais.com/premiere7/",
+        "imgUrl": "https://embedcanais.com/images/premiere7.png"
+    },
+    {
+        "id": "67",
+        "name": "Premiere 8",
+        "url": "https://embedcanais.com/premiere8/",
+        "imgUrl": "https://embedcanais.com/images/premiere8.png"
+    },
+    {
+        "id": "68",
+        "name": "Premiere Clubes",
+        "url": "https://embedcanais.com/premiereclubes/",
+        "imgUrl": "https://embedcanais.com/images/premiere8.png"
+    },
+    {
+        "id": "69",
+        "name": "Record MG",
+        "url": "https://embedcanais.com/recordmg/",
+        "imgUrl": "https://embedcanais.com/images/recordmg.png"
+    },
+    {
+        "id": "70",
+        "name": "Record News",
+        "url": "https://embedcanais.com/recordnews/",
+        "imgUrl": "https://embedcanais.com/images/recordnews.png"
+    },
+    {
+        "id": "71",
+        "name": "Record RJ",
+        "url": "https://embedcanais.com/recordrj/",
+        "imgUrl": "https://embedcanais.com/images/recordrj.png"
+    },
+    {
+        "id": "72",
+        "name": "Record SP",
+        "url": "https://embedcanais.com/recordsp/",
+        "imgUrl": "https://embedcanais.com/images/recordsp.png"
+    },
+    {
+        "id": "73",
+        "name": "RedeTV!",
+        "url": "https://embedcanais.com/redetv/",
+        "imgUrl": "https://embedcanais.com/images/redetv.png"
+    },
+    {
+        "id": "74",
+        "name": "SBT SP",
+        "url": "https://embedcanais.com/sbtsp/",
+        "imgUrl": "https://embedcanais.com/images/sbtsp.png"
+    },
+    {
+        "id": "75",
+        "name": "Sony Channel",
+        "url": "https://embedcanais.com/sonychannel/",
+        "imgUrl": "https://embedcanais.com/images/sonychannel.png"
+    },
+    {
+        "id": "76",
+        "name": "Space",
+        "url": "https://embedcanais.com/space/",
+        "imgUrl": "https://embedcanais.com/images/space.png"
+    },
+    {
+        "id": "77",
+        "name": "SporTV",
+        "url": "https://embedcanais.com/sportv/",
+        "imgUrl": "https://embedcanais.com/images/sportv.png"
+    },
+    {
+        "id": "78",
+        "name": "SporTV 2",
+        "url": "https://embedcanais.com/sportv2/",
+        "imgUrl": "https://embedcanais.com/images/sportv2.png"
+    },
+    {
+        "id": "79",
+        "name": "SporTV 3",
+        "url": "https://embedcanais.com/sportv3/",
+        "imgUrl": "https://embedcanais.com/images/sportv3.png"
+    },
+    {
+        "id": "80",
+        "name": "Studio Universal",
+        "url": "https://embedcanais.com/studiouniversal/",
+        "imgUrl": "https://embedcanais.com/images/studiouniversal.png"
+    },
+    {
+        "id": "81",
+        "name": "Telecine Action",
+        "url": "https://embedcanais.com/tcaction/",
+        "imgUrl": "https://embedcanais.com/images/tcaction.png"
+    },
+    {
+        "id": "82",
+        "name": "Telecine Cult",
+        "url": "https://embedcanais.com/tccult/",
+        "imgUrl": "https://embedcanais.com/images/tccult.png"
+    },
+    {
+        "id": "83",
+        "name": "Telecine Fun",
+        "url": "https://embedcanais.com/tcfun/",
+        "imgUrl": "https://embedcanais.com/images/tcfun.png"
+    },
+    {
+        "id": "84",
+        "name": "Telecine Pipoca",
+        "url": "https://embedcanais.com/tcpipoca/",
+        "imgUrl": "https://embedcanais.com/images/tcpipoca.png"
+    },
+    {
+        "id": "85",
+        "name": "Telecine Premium",
+        "url": "https://embedcanais.com/tcpremium/",
+        "imgUrl": "https://embedcanais.com/images/tcpremium.png"
+    },
+    {
+        "id": "86",
+        "name": "Telecine Touch",
+        "url": "https://embedcanais.com/tctouch/",
+        "imgUrl": "https://embedcanais.com/images/tctouch.png"
+    },
+    {
+        "id": "87",
+        "name": "TNT",
+        "url": "https://embedcanais.com/tnt/",
+        "imgUrl": "https://embedcanais.com/images/tnt.png"
+    },
+    {
+        "id": "88",
+        "name": "TNT Novelas",
+        "url": "https://embedcanais.com/tntnovelas/",
+        "imgUrl": "https://embedcanais.com/images/tntnovelas.png"
+    },
+    {
+        "id": "89",
+        "name": "TNT Series",
+        "url": "https://embedcanais.com/tntseries/",
+        "imgUrl": "https://embedcanais.com/images/tntseries.png"
+    },
+    {
+        "id": "90",
+        "name": "Tooncast",
+        "url": "https://embedcanais.com/tooncast/",
+        "imgUrl": "https://embedcanais.com/images/tooncast.png"
+    },
+    {
+        "id": "91",
+        "name": "TV Cultura",
+        "url": "https://embedcanais.com/tvcultura/",
+        "imgUrl": "https://embedcanais.com/images/tvcultura.png"
+    },
+    {
+        "id": "92",
+        "name": "Universal TV",
+        "url": "https://embedcanais.com/universaltv/",
+        "imgUrl": "https://embedcanais.com/images/universaltv.png"
+    },
+    {
+        "id": "93",
+        "name": "Warner Channel",
+        "url": "https://embedcanais.com/warner/",
+        "imgUrl": "https://embedcanais.com/images/warner.png"
+    }
+]
